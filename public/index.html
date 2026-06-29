@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta name="description" content="Jazz🔥 Chat - Real-time messaging PWA">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/icon-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/icon-192.svg">
+  <title>Jazz🔥 Chat</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🎷 Jazz🔥</h1>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </header>
+
+    <main>
+      <div id="messages"></div>
+    </main>
+
+    <footer>
+      <form id="chatForm">
+        <input type="text" id="input" placeholder="Type a message..." autocomplete="off" required>
+        <button type="submit" id="sendBtn">Send</button>
+      </form>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
